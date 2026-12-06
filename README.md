@@ -182,3 +182,7 @@ Bu bir "Eğitim Projesi"dir. Katkılarınızın akademik değer taşımasını b
 
 ## ⚖️ Lisans
 Bu eğitim projesi **MIT Lisansı** ile korunmaktadır. Bilginin özgürce yayılmasını ve eğitimin demokratikleşmesini savunuyoruz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

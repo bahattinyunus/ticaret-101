@@ -1,8 +1,0 @@
-# System files
-.DS_Store
-Thumbs.db
-
-# Gemini/Antigravity artifacts (if any ended up here accidentally)
-implementation_plan.md
-task.md
-walkthrough.md
